@@ -288,22 +288,130 @@ main {
     }
 
     /* section about css */
-    .about {
-            background-color: white;
-            padding: 35px;
-            border-radius: 16px;
-            margin-bottom: 50px;
-            border: 1px solid #ffffffcb;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    .about-grid {
+        display: grid;
+        grid-template-columns: 5fr 7fr;
+        gap: 4.5rem;
+        align-items: start;
+    }
 
-        img {
-            float: left;
-            width: 160px;
-            height: 160px;
-            border-radius: 12px;
-            margin-right: 20px;
-            margin-bottom: 5px;
+    .card-container {
+        position: relative;
+        max-width: 25rem;
+        margin: 0 auto;
+    }
+
+    .profile-wrapper {
+        position: relative;
+        z-index: 1;
+        padding: 0.5rem;
+        aspect-ratio: 4 / 5;
+        background-color: var(--bg);
+        border: 1px solid var(--border-soft);
+        border-radius: 1.5rem;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        transition: transform 0.4s ease;
+
+        :hover {
+            transform: translateY(-5px);
         }
+    }
+
+
+    .profile-2 {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 1.1rem;
+        transition: transform 0.6s ease;
+    }
+
+    .profile-wrapper:hover .profile-2 {
+        transform: scale(1.05);
+    }
+
+    .watermark {
+        position: absolute;
+        bottom: -2rem;
+        left: -1.5rem;
+        font-size: 5.5rem;
+        font-weight: 900;
+        letter-spacing: -0.06em;
+        color: var(--text-secondary);
+        opacity: 0.08;
+        user-select: none;
+        pointer-events: none;
+    }
+
+    .about-bio-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+    }
+
+    .bio-box h4,
+    .details-title {
+        font-size: 1.15rem;
+        font-weight: 700;
+        padding-bottom: 0.85rem;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .bio-box p {
+        font-size: 0.96rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        line-height: 1.75;
+    }
+
+    .personal-details {
+        margin-top: 3rem;
+    }
+
+    .details-title {
+        border-left: 4px solid var(--text-primary);
+        padding-left: 0.9rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .details-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.25rem 2rem;
+    }
+
+    .detail-item {
+        display: flex;
+        flex-direction: column;
+        padding: 0.5rem 0.65rem;
+        margin: -0.5rem -0.65rem;
+        border-radius: 0.75rem;
+        transition: background-color 0.25s ease;
+
+        :hover {
+            background-color: var(--surface);
+        }
+    }
+
+    .detail-label {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--text-secondary);
+        margin-bottom: 0.2rem;
+    }
+
+    .detail-value {
+        font-size: 0.96rem;
+        font-weight: 600;
+    }
+
+    .detail-link {
+        text-decoration: underline;
+        text-underline-offset: 4px;
     }
 
     /* section skill css */
