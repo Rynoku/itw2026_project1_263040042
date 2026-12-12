@@ -3,14 +3,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap");
 
 :root {
-  --bg: #fdfdfd;
-  --text-primary: #111827;
-  --text-secondary: #6b7280;
-  --nav-bg: #fdfdfdd9;
-  --surface: #f3f4f6;
-  --border: #6b728033;
-  --border-soft: #6b72801f;
-  --shadow: 0 12px 30px -8px #0000001a;
+  --bg: #F3F8FD;
+  --text-primary: #223A5E;
+  --text-secondary: #4D79A8;
+  --nav-bg: #f3f8fde0;
+  --surface: #D0E1F2;
+  --border: #6E9ECC;
+  --border-soft: #6e9ecc59;
+  --shadow: 0 6px 20px #223a5e14;
 }
 
 * {
@@ -83,7 +83,7 @@ header {
   justify-content: space-between;
   padding: 0.85rem 2rem;
   background-color: var(--nav-bg);
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(5px);
   border: 1px solid var(--border);
   border-radius: 999px;
   box-shadow: var(--shadow);
