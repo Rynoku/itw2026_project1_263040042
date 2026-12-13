@@ -1,3 +1,5 @@
+color:
+
 default
   --bg: #fdfdfd;
   --text-primary: #111827;
@@ -48,7 +50,7 @@ xanthous
   --border-soft: #78011633;
   --shadow: 0 6px 20px #7801161f;
 
-ocean blue
+ocean blue (terang)
   --bg: #F3F8FD;
   --text-primary: #223A5E;
   --text-secondary: #4D79A8;
@@ -68,8 +70,6 @@ ocean blue(gelap)
   --border-soft: #9fc0e333;
   --shadow: 0 8px 24px #0e192a73;
 
-
-
 --bg: ;
 --text-primary: ;
 --text-secondary: ;
@@ -78,3 +78,29 @@ ocean blue(gelap)
 --border: ;
 --border-soft: ;
 --shadow: ;
+
+profile:
+
+default
+  .hero-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile-ring {
+    padding: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--bg);
+    border: 1px solid var(--border-soft);
+    box-shadow: var(--shadow);
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .profile-1 {
+    width: clamp(250px, 28vw, 370px);
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+  }
