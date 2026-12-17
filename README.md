@@ -33,4 +33,4 @@ Palet warna :
 ## 🏆 Bonus yang diklaim
 - Dark mode: `css/style.css`
 - Reduced motion: `css/style.css`
-- Lighthouse: ![Screenshot Lighthouse](img/lighthouse.png)
+- Lighthouse: ![Screenshot Lighthouse](public/img/lighthouse.png)

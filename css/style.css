@@ -25,6 +25,11 @@ html {
 
 body {
   background-color: var(--bg);
+  background-image:
+    linear-gradient(to right, rgba(128, 128, 128, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(128, 128, 128, 0.12) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-attachment: fixed;
   color: var(--text-primary);
   font-family: "Poppins", sans-serif;
   line-height: 1.6;
@@ -76,22 +81,84 @@ header {
 }
 
 .navbar {
+  position: relative;
   width: 100%;
   max-width: 64rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0.85rem 2rem;
-  background-color: var(--nav-bg);
-  backdrop-filter: blur(5px);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  box-shadow: var(--shadow);
+
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-color: var(--nav-bg);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+  }
 
   .nav-logo {
     font-size: 1.35rem;
     font-weight: 900;
     letter-spacing: -0.05em;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .menu {
+    display: none;
+    position: relative;
+    width: 28px;
+    height: 24px;
+    cursor: pointer;
+
+    .garis-menu {
+      position: absolute;
+      left: 50%;
+      width: 26px;
+      height: 2px;
+      background-color: var(--text-primary);
+      transition: all 0.3s ease-in-out;
+      border: 0 solid var(--text-primary);
+      border-radius: 999px;
+      transform: translate(-50%, -50%);
+
+      &:nth-child(1) {
+        top: 4px;
+      }
+
+      &:nth-child(2) {
+        top: 12px;
+      }
+
+      &:nth-child(3) {
+        top: 20px;
+      }
+    }
+  }
+
+  .menu-toggle:checked ~ .menu {
+    .garis-menu:nth-child(1),
+    .garis-menu:nth-child(3) {
+      top: 12px;
+      width: 0;
+      opacity: 0;
+    }
+
+    .garis-menu:nth-child(2) {
+      width: 22px;
+      height: 22px;
+      background-color: transparent;
+      border-width: 2px;
+      border-radius: 50%;
+    }
   }
 
   .nav-menu {
@@ -866,24 +933,45 @@ footer {
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .navbar {
-    flex-direction: column;
-    gap: 0.6rem;
-    padding: 0.85rem 1.25rem;
-    border-radius: 1.5rem;
+    padding: 0.85rem 1.5rem;
+
+    .menu {
+      display: block;
+    }
 
     .nav-menu {
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.7rem 1.15rem;
+      display: none;
+      position: absolute;
+      top: calc(100% + 0.75rem);
+      right: 0;
+      width: 100%;
+      max-width: 250px;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 1.25rem;
+      background-color: var(--nav-bg);
+      border: 1px solid var(--border);
+      -webkit-backdrop-filter: blur(5px);
+      backdrop-filter: blur(5px);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      box-shadow: var(--shadow);
 
       a {
-        font-size: 0.82rem;
+        display: block;
+        padding: 0.5rem 0.75rem;
       }
     }
-  }
 
+    .menu-toggle:checked ~ .nav-menu {
+      display: flex;
+    }
+  }
+}
+
+@media (max-width: 640px) {
   main section {
     padding: 4.5rem 1.25rem;
   }
