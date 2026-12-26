@@ -134,19 +134,19 @@
                  <span class="detail-label">Place of Birth</span>
                  <span class="detail-value">Bandung, Indonesia</span>
                </div>
-
-             <!-- nomor -->
-               <div class="detail-item">
-                 <span class="detail-label">Phone</span>
-                 <span class="detail-value">+62 819-4991-6718</span>
-               </div>
-                
+               
              <!-- umur -->
                <div class="detail-item">
                  <span class="detail-label">Age</span>
                  <span class="detail-value">18 years old</span>
                </div>
 
+             <!-- program studi -->
+               <div class="detail-item">
+                 <span class="detail-label">Major</span>
+                 <span class="detail-value">Informatics Engineering</span>
+               </div>
+                
              <!-- email -->
                <div class="detail-item">
                  <span class="detail-label">Email</span>
@@ -371,6 +371,7 @@
        </div>
 
        <div class="project-grid">
+        <!-- project 1 -->
          <article class="project-item">
            <div class="project-thumb">
              <img src="public/img/logo-scholarpath.jpg" alt="ScholarPath" loading="lazy" width="300" height="200">
@@ -393,6 +394,7 @@
            </div>
          </article>
 
+        <!-- project 2 --> 
          <article class="project-item">
            <div class="project-thumb">
              <img src="public/img/logo-portofolio.jpg" alt="Portofolio" loading="lazy" width="300" height="200">
@@ -414,6 +416,7 @@
            </div>
          </article>
 
+        <!-- project 3 -->
          <article class="project-item">
            <div class="project-thumb">
              <img src="public/img/logo-batiqyunik.jpg" alt="BatiQyunik" loading="lazy" width="300" height="200">
@@ -449,6 +452,7 @@
          <h2>Contact Me</h2>
        </div>
 
+      <!-- google map --> 
        <div class="contact-grid">
          <div class="contact-map">
            <div class="map-badge">
@@ -464,6 +468,7 @@
            </iframe>
          </div>
 
+        <!-- github --> 
          <div class="contact-links">
            <a href="https://github.com/Rynoku" target="_blank" rel="noopener noreferrer" class="contact-card github" aria-label="Kunjungi GitHub saya">
              <div class="contact-left">
@@ -478,6 +483,7 @@
              <span class="contact-arrow">➔</span>
            </a>
 
+          <!-- email -->
            <a href="mailto:fakhriibadilkirom@gmail.com" class="contact-card gmail" aria-label="Kunjingi Gmail saya">
              <div class="contact-left">
                <span class="contact-icon">
@@ -490,20 +496,8 @@
              </div>
              <span class="contact-arrow">➔</span>
            </a>
-
-           <a href="https://wa.me/6281949916718" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp" aria-label="Kontak WhatsApp saya">
-             <div class="contact-left">
-               <span class="contact-icon">
-                 <img src="public/icons/whatsapp.svg" alt="logo whatsapp" aria-hidden="true">
-               </span>
-               <div>
-                 <h4>WhatsApp</h4>
-                 <p>+62 819-4991-6718</p>
-               </div>
-             </div>
-             <span class="contact-arrow">➔</span>
-           </a>
-
+           
+          <!-- linkedin -->
            <a href="https://www.linkedin.com/in/fakhri-ibadil-kirom-841122441/" target="_blank" rel="noopener noreferrer" class="contact-card linkedin" aria-label="Kunjungi Linkedin saya">
              <div class="contact-left">
                <span class="contact-icon">
@@ -516,7 +510,22 @@
              </div>
              <span class="contact-arrow">➔</span>
            </a>
+            
+          <!-- discord -->
+           <a href="https://discord.gg/DEADy6JE" target="_blank" rel="noopener noreferrer" class="contact-card discord" aria-label="Kontak Discord saya">
+             <div class="contact-left">
+               <span class="contact-icon">
+                 <img src="public/icons/discord.svg" alt="logo discord" aria-hidden="true">
+               </span>
+               <div>
+                 <h4>Discord</h4>
+                 <p>@pailec</p>
+               </div>
+             </div>
+             <span class="contact-arrow">➔</span>
+           </a>
 
+          <!-- instagram -->
            <a href="https://instagram.com/fakhri.ik" target="_blank" rel="noopener noreferrer" class="contact-card instagram" aria-label="Kunjungi Instagram saya">
              <div class="contact-left">
                <span class="contact-icon">
@@ -530,6 +539,7 @@
              <span class="contact-arrow">➔</span>
            </a>
 
+          <!-- tiktok -->
            <a href="https://tiktok.com/@ayiwoon" target="_blank" rel="noopener noreferrer" class="contact-card tiktok" aria-label="Kunjungi Tiktok saya">
              <div class="contact-left">
                <span class="contact-icon">
@@ -543,6 +553,46 @@
              <span class="contact-arrow">➔</span>
            </a>
          </div>
+       </div>
+
+       <!-- contact form -->
+       <div class="contact-form-card">
+         <h4 class="form-title">Send a Message</h4>
+
+         <form class="contact-form" action="#" method="POST">
+           <div class="form-grid">
+             <div class="form-group">
+               <label for="name">Name</label>
+               <input type="text" id="name" name="name" placeholder="Nama Lengkap" autocomplete="name" required>
+             </div>
+
+             <div class="form-group">
+               <label for="company">Company</label>
+               <input type="text" id="company" name="company" placeholder="Instansi (opsional)" autocomplete="organization">
+             </div>
+
+             <div class="form-group">
+               <label for="email">Email</label>
+               <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+             </div>
+
+             <div class="form-group">
+               <label for="phone">Phone</label>
+               <input type="tel" id="phone" name="phone" placeholder="+62 8XX-XXXX-XXXX" autocomplete="tel">
+             </div>
+
+             <div class="form-group full-width">
+               <label for="message">Message</label>
+               <textarea id="message" name="message" rows="5" placeholder="Tulis pesan, proyek, atau pertanyaan di sini..." required></textarea>
+             </div>
+           </div>
+
+           <div class="form-actions">
+             <button type="submit" class="btn btn-primary btn-submit">
+               Send Message ➔
+             </button>
+           </div>
+         </form>
        </div>
      </section>
 
